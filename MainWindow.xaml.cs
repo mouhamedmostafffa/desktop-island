@@ -5,6 +5,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Threading;
 using DynamicIsland.Desktop.Models;
+using DynamicIsland.Desktop.Services;
 
 namespace DynamicIsland.Desktop;
 

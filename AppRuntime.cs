@@ -34,7 +34,7 @@ public sealed class AppRuntime : IDisposable
         Store.Save(Settings);
         if (Volume != null) Volume.Step = (float)Settings.VolumeStep;
         IslandWindow.ApplySettings();
-        try { Volume.SetEnabled(Settings.CustomVolumeHud); }
+        try { Volume?.SetEnabled(Settings.CustomVolumeHud); }
         catch (Exception ex) { Settings.CustomVolumeHud = false; Store.Save(Settings); MessageBox.Show("Custom volume controls could not start: " + ex.Message, "Dynamic Island", MessageBoxButton.OK, MessageBoxImage.Warning); }
         try { StartupManager.SetEnabled(Settings.StartWithWindows); } catch { }
     }
